@@ -58,12 +58,12 @@ type MsgFinished struct {
 }
 
 func initialModel() model {
-	// dateFrom := "20250608"
+	dateFrom := "20250608"
 	m := model{
 		urls: []string{
 			"https://www.youtube.com/@Bushwackerhistory/videos",
 		},
-		dateFrom:  nil, // &dateFrom
+		dateFrom:  &dateFrom,
 		audioOnly: true,
 
 		spinner: spinner.New(),
